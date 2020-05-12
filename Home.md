@@ -1,0 +1,23 @@
+# Welcome to the progress update
+
+## Meeting 1: Saturday (May 9)
+* We discussed regarding milestone 4, and divided work between 3 of us.
+* We discussed about the development part for user stories planned for Sprint 0.
+* We discussed about the bugs we received during testing of the code previously implemented.
+* We shared our ideas to help fix the bugs in the code.
+* We decided to meet again on Tuesday to discuss the progress.
+* We discussed on the logic to implement signup page.
+* We created a common google doc file, so that all team member can add details to the file to track updates.
+* Screenshot of this meeting was taken.
+
+### Meeting 2: Tuesday (May 12)
+* We discussed about the tasks given to each member.
+* Our group members had some queries and it was clarified.
+* The code was completed for 4 user stories but we had to do refactoring to fine tune few features.
+* During this meeting we discussed about the issues faced and expect to resolve it before milestone 4 submission.
+* We updated the test case document and posted the bugs with bug ID against respective user story in Youtrack.
+* Bug ID and bug description was added to Youtrack.
+* We ticked off the user stories completed in Youtrack.
+* We decided to track meeting minutes in Github wiki.
+* Milestone document structure and preparation was discussed.
+* Screenshot was taken for this meeting.
