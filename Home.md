@@ -35,7 +35,7 @@
 * We created a common google doc file, so that all team member can add details to the file to track updates.
 * Screenshot of this meeting was taken.
 
-### Meeting 3: Tuesday (May 19)
+### Meeting 4: Tuesday (May 19)
 * We discussed the tasks of milestone 5 we had completed.
 * We prepared the document file for the milestone 5 submission  
 * We successfully completed Selenium testing
