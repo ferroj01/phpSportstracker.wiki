@@ -36,15 +36,16 @@
 * Screenshot of this meeting was taken.
 
 ### Meeting 4: Tuesday (May 19)
-* We discussed the tasks of milestone 5 we had completed.
-* We prepared the document file for the milestone 5 submission  
-* We successfully completed Selenium testing
-* Screenshots of Selenium testing was attached in the milestone 5 document
+* We discussed the tasks of milestone 5 that we had completed.
+* We prepared the document file for the milestone 5 submission.
+* We tried out Selenium testing and it was working well.
+* Screenshots of successful Selenium testing was taken.
 * We rectified the bugs we faced during sprint 0
-* We discussed Sprint review and Sprint Retrospective questions given in the assignment 1 file
-* We finalized the Sprint Retrospective points we have to include in the milestone 5 document. 
-* We added two standup meeting updates in Github for this week
-* We discussed the presentation questions for Week 10
+* We discussed Sprint review and Sprint Retrospective after completing Sprint 0.
+* We finalized the Sprint Retrospective points we have to include in the milestone 5 document.
+* We calculated the velocity and generated the burndown chart from Youtrack.
+* We added two standup meeting updates in Github for this week.
 * Screenshot of this meeting was taken.
+
 
 
